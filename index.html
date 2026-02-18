@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Հարսանյաց Հրավեր</title>
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<body>
+
+    <video autoplay muted loop id="bgVideo">
+        <source src="media/video/wedding.mp4" type="">
+    </video>
+
+    <section class="hero">
+        <div class="section1">
+            <h1>Հարսանյաց Հրավեր</h1>
+            <div class="couple-names">
+                <span class="name left">Մարկ</span>
+                <span class="and">ԵՎ</span>
+                <span class="name right">Աննա</span>
+            </div>
+            <img src="media/images/image1.jpg" alt="image1">
+
+        </div>
+
+        <div class="section2">
+            <p class="invitation-text">
+                Սիրով հրավիրում ենք Ձեզ մասնակցելու մեր կյանքի ամենագեղեցիկ օրվան՝
+                մեր հարսանիքին <br>
+            </p>
+
+            <div class="calendar">
+                <div class="header">
+                    <span>Ապրիլ</span>
+                    <span>2026</span>
+                </div>
+
+                <div class="weekdays">
+                    <span>Երկ</span>
+                    <span>Երք</span>
+                    <span>Չրք</span>
+                    <span>Հնգ</span>
+                    <span>Ուրբ</span>
+                    <span>Շբթ</span>
+                    <span>Կիր</span>
+                </div>
+
+                <div class="days">
+                    <span></span>
+                    <span></span>
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                    <span>11</span>
+                    <span>12</span>
+                    <span>13</span>
+                    <span>14</span>
+                    <span>15</span>
+                    <span>16</span>
+                    <span>17</span>
+                    <span>18</span>
+                    <span>19</span>
+                    <span>20</span>
+                    <span>21</span>
+                    <span>22</span>
+                    <span class="selected">
+                        23
+                        <svg viewBox="0 0 100 90">
+                            <path d="M50 80
+            C20 60, 0 40, 25 20
+            C40 5, 50 20, 50 20
+            C50 20, 60 5, 75 20
+            C100 40, 80 60, 50 80" />
+                        </svg>
+                    </span>
+
+                    <span>24</span>
+                    <span>25</span>
+                    <span>26</span>
+                    <span>27</span>
+                    <span>28</span>
+                    <span>29</span>
+                    <span>30</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section3">
+            <img src="media/images/ekexeci.jpg" alt="ekexeci">
+            <p>Սուրբ Աստվածածին</p>
+            <p>եկեղեցի</p>
+            <p>Ժամը 14։30</p>
+
+            <a
+                href="https://www.google.com/maps/search/%D5%BD%D5%B8%D6%82%D6%80%D5%A2+%D5%A1%D5%BD%D5%BF%D5%BE%D5%A1%D5%AE%D5%A1%D5%AE%D5%AB%D5%B6+%D5%A5%D6%80%D5%A5%D6%82%D5%A1%D5%B6/@40.2003413,44.5948242,13z?entry=ttu&g_ep=EgoyMDI2MDIwOS4wIKXMDSoASAFQAw%3D%3D">
+                <button>Քարտեզ</button>
+            </a>
+        </div>
+
+        <div class="section4">
+            <img src="media/images/resturant.jpg" alt="resturant">
+
+            <p>ՖԼՈՐԵՆՍ ԲԵՆԴ</p>
+            <p>Ժամը 17։30</p>
+            <a
+                href="https://www.google.com/maps/search/64+2+%D4%B2%D5%A1%D6%80%D5%A2%D5%B5%D5%B8%D6%82%D5%BD%D5%AB+%D6%83%D5%B8%D5%B2%D5%B8%D6%81+%D4%B5%D6%80%D6%87%D5%A1%D5%B6+0028/@40.1897049,44.4833533,20z?entry=s&sa=X&ved=1t%3A199789">
+                <button>Քարտեզ</button>
+            </a>
+
+        </div>
+
+        <form class="section5" id="rsvpForm">
+            <h3>Խնդրում ենք հաստատել Ձեր ներկայությունը</h3>
+            <p>Սպասում ենք Ձեր պատասխանին մինչև`</p>
+            <p class="text">10.04.2026</p>
+
+            <input type="text" name="name" placeholder="Անուն Ազգանուն" required /> <br>
+
+            <div class="label1">
+                <label>
+                    <input type="radio" name="attendance" value="yes" required>
+                    Կգանք
+                </label>
+
+                <label>
+                    <input type="radio" name="attendance" value="no">
+                    Ցավոք չենք կարող գալ
+                </label>
+            </div>
+            <input type="text" name="number" placeholder=" Հյուրերի Քանակը" required /><br>
+
+            <button type="submit">ՈՒղարկել</button>
+
+        </form>
+
+
+    </section>
+
+    <script src="scrypt.js"></script>
+</body>
+
+</html>
